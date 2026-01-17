@@ -125,7 +125,7 @@ export default function HomePage() {
                 asChild
                 size="lg"
                 variant="outline"
-                className="border-2 border-white text-white hover:bg-white hover:text-brown transition-all duration-300 hover:-translate-y-1 text-base px-8"
+                className="border-2 border-white text-black hover:bg-white hover:text-brown transition-all duration-300 hover:-translate-y-1 text-base px-8"
               >
                 <Link href="/shop">Shop Now</Link>
               </Button>
